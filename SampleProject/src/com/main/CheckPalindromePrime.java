@@ -63,10 +63,10 @@ public class CheckPalindromePrime {
 		else {
 			
 			if (checkPalindrome(number)) {
-				System.out.println("The number is palidrome.");
+				System.out.println("pallindrome.");
 			}
 			else if (checkPrime(number)) {
-				System.out.println("The number is prime.");
+				System.out.println("prime.");
 			}
 			else {
 				System.out.println("The number is not palindrome or prime.");
