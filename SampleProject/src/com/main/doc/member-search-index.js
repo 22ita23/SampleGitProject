@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"com.main","c":"HelloWorldApp","l":"HelloWorldApp()","u":"%3Cinit%3E()"},{"p":"com.main","c":"HelloWorldApp","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"com.main","c":"HelloWorldApp","l":"printNews()"}];updateSearchResults();
